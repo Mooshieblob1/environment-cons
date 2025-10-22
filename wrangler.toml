@@ -1,0 +1,13 @@
+name = "environment-cons"
+# Set compatibility_date to a recent past date to avoid "in the future" errors in older wrangler installs.
+compatibility_date = "2025-10-21"
+
+# If you plan to deploy, set `account_id` here (or run `wrangler login`). Do NOT leave it as an empty string.
+# account_id = "<your-account-id>"
+
+[site]
+bucket = "public"
+
+# Note:
+# - Removed deprecated `site.entry-point` and other unexpected top-level fields.
+# - Use `npx wrangler` (project devDependency v4) to avoid global wrangler version issues.

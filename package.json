@@ -1,0 +1,14 @@
+{
+  "name": "environment-cons",
+  "version": "1.0.0",
+  "description": "Static site: The Conservative View on Environmentalism",
+  "private": true,
+  "scripts": {
+    "start": "npx wrangler pages dev public --port 8787",
+    "dev": "npm run start",
+    "deploy": "npx wrangler deploy --project-name=environment-cons"
+  },
+  "devDependencies": {
+    "wrangler": "^4.44.0"
+  }
+}

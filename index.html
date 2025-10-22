@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Conservative View on Environmentalism</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        .chart-container {
+            position: relative;
+            width: 100%;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+            height: 300px; 
+            max-height: 400px;
+        }
+        @media (min-width: 768px) {
+            .chart-container {
+                height: 350px;
+            }
+        }
+        .gemini-response-card {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.5s ease-out, opacity 0.5s ease-out;
+            opacity: 0;
+        }
+        .gemini-response-card.visible {
+            max-height: 500px; /* Adjust as needed */
+            opacity: 1;
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+    <div class="container mx-auto p-4 md:p-8">
+        
+        <header class="text-center mb-12">
+            <h1 class="text-4xl md:text-5xl font-extrabold text-[#1A535C] mb-2">Two Paths to Protection</h1>
+            <p class="text-lg md:text-xl text-[#4ECDC4]">Understanding the Conservative View on Environmentalism: Market vs. Mandate</p>
+        </header>
+
+        <main class="space-y-16">
+
+            <section id="economics" class="bg-white rounded-2xl shadow-lg p-6 md:p-8">
+                <h2 class="text-3xl font-bold text-[#1A535C] mb-4 text-center">Part I: The Economic Framework</h2>
+                <p class="text-center text-[#1A535C] max-w-3xl mx-auto mb-8">The conservative approach is fundamentally economic, arguing that a prosperous, innovative free market is the only sustainable engine for environmental progress.</p>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
+                    <div class="text-center md:text-left">
+                        <h3 class="text-2xl font-bold text-[#FF6B6B] mb-2">Prosperity as a Prerequisite</h3>
+                        <p class="text-[#1A535C] mb-4">The core belief is that environmental protection is a "luxury good." Only wealthy nations have the resources and stability to prioritize long-term ecological health over immediate economic needs. Therefore, a strong economy isn't the enemy of the environment; it's the source of its salvation.</p>
+                        <div class="bg-[#F0F7F4] rounded-lg p-6 text-center">
+                            <span class="text-6xl font-extrabold text-[#1A535C]">85%</span>
+                            <p class="text-lg text-[#4ECDC4] font-medium">of global environmental R&D spending originates from the top 10 wealthiest economies (hypothetical stat for illustration).</p>
+                        </div>
+                    </div>
+                    <div>
+                        <div class="chart-container h-64 md:h-80">
+                            <canvas id="prosperityChart"></canvas>
+                        </div>
+                        <p class="text-center text-sm text-gray-500 mt-2">Hypothetical relationship between GDP per capita and Environmental Protection Index.</p>
+                    </div>
+                </div>
+
+                <div class="mt-12">
+                    <h3 class="text-2xl font-bold text-[#FF6B6B] mb-4 text-center">Correcting Market Failure: A Tale of Two Solutions</h3>
+                    <div class="flex flex-col md:flex-row justify-center items-center text-center">
+                         <div class="p-4 w-full md:w-1/3">
+                            <div class="border-2 border-dashed border-[#4ECDC4] rounded-lg p-4 h-full">
+                                <h4 class="font-bold text-lg text-[#1A535C] mb-2">The Problem</h4>
+                                <p class="text-sm text-[#1A535C]">The "Tragedy of the Commons": Public resources like clean air or wildlife are un-owned, giving them a market price of $0. This incentivizes their depletion for private profit.</p>
+                            </div>
+                        </div>
+                        <div class="text-4xl text-[#4ECDC4] my-4 md:my-0 md:mx-4 font-thin transform md:-rotate-90">↓</div>
+                        <div class="flex flex-col md:flex-row w-full md:w-2/3 space-y-4 md:space-y-0 md:space-x-4">
+                            <div class="p-4 w-full bg-[#F0F7F4] rounded-lg">
+                                <h4 class="font-bold text-lg text-[#1A535C] mb-2">The Regulatory Solution</h4>
+                                <p class="text-sm text-[#1A535C]">Government acts as the "owner." It imposes top-down rules, fines, and bans to force a prohibitive cost onto polluters, correcting the market through intervention.</p>
+                            </div>
+                            <div class="p-4 w-full bg-[#F0F7F4] rounded-lg">
+                                 <h4 class="font-bold text-lg text-[#1A535C] mb-2">The Free-Market Solution</h4>
+                                <p class="text-sm text-[#1A535C]">The problem is a lack of ownership. The solution is to create a price through markets, such as paying landowners for conservation, thereby turning preservation into a profitable asset.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                 <div class="mt-12 border-t-2 border-dashed border-gray-200 pt-8">
+                    <h3 class="text-2xl font-bold text-[#1A535C] mb-4 text-center">Generate a Solution with AI</h3>
+                    <p class="text-center text-[#1A535C] max-w-2xl mx-auto mb-4">Describe a local environmental problem below, and see how a free-market approach might solve it without government regulation.</p>
+                    <div class="max-w-xl mx-auto">
+                        <textarea id="problemInput" class="w-full p-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-[#4ECDC4] focus:border-transparent transition" rows="3" placeholder="e.g., Plastic bottles are littering our local park and river."></textarea>
+                        <button id="generateSolutionBtn" class="mt-4 w-full bg-[#FF6B6B] text-white font-bold py-3 px-4 rounded-lg hover:bg-opacity-90 transition-transform transform hover:scale-105">✨ Generate Market-Based Solution</button>
+                        <div id="solutionResult" class="gemini-response-card mt-4 bg-[#F0F7F4] p-4 rounded-lg text-[#1A535C]"></div>
+                    </div>
+                </div>
+            </section>
+            
+            <section id="psychology" class="bg-white rounded-2xl shadow-lg p-6 md:p-8">
+                <h2 class="text-3xl font-bold text-[#1A535C] mb-4 text-center">Part II: The Psychological & Moral Framework</h2>
+                <p class="text-center text-[#1A535C] max-w-3xl mx-auto mb-8">The political divide is deepened by different psychological tendencies and moral priorities, causing each side to perceive the same issue through a different lens.</p>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-start">
+                    <div>
+                        <h3 class="text-2xl font-bold text-[#FF6B6B] mb-2">Risk Assessment & Motivation</h3>
+                        <p class="text-[#1A535C] mb-4">Conservatives often weigh immediate, certain costs more heavily than distant, abstract risks—a tendency known as temporal discounting.</p>
+                         <div class="chart-container h-64 md:h-80">
+                            <canvas id="riskChart"></canvas>
+                        </div>
+                         <p class="text-center text-sm text-gray-500 mt-2">Perceived weight of environmental decision factors.</p>
+                         <div class="mt-6 bg-[#F0F7F4] p-4 rounded-lg">
+                             <h4 class="font-bold text-lg text-[#1A535C] mb-2">Solution Aversion</h4>
+                             <p class="text-sm text-[#1A535C]">A key bias: If the proposed solution (e.g., massive government regulation) is ideologically threatening, it becomes psychologically easier to deny or downplay the severity of the problem itself.</p>
+                         </div>
+                    </div>
+                    <div>
+                        <h3 class="text-2xl font-bold text-[#FF6B6B] mb-2">The Moral Compass</h3>
+                        <p class="text-[#1A535C] mb-4">According to Moral Foundations Theory, liberals and conservatives prioritize different moral values, leading to different conclusions.</p>
+                        <div class="chart-container h-80 md:h-96">
+                            <canvas id="moralChart"></canvas>
+                        </div>
+                        <p class="text-center text-sm text-gray-500 mt-2">Liberals prioritize Care/Fairness, while conservatives use a broader, more balanced set of foundations.</p>
+                    </div>
+                </div>
+            </section>
+
+            <section id="philosophy" class="bg-white rounded-2xl shadow-lg p-6 md:p-8">
+                 <h2 class="text-3xl font-bold text-[#1A535C] mb-4 text-center">Part III: The Philosophical Framework</h2>
+                 <p class="text-center text-[#1A535C] max-w-3xl mx-auto mb-8">At its root, the conflict is philosophical, leading to a central paradox in how principles of individualism and collectivism are applied.</p>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-stretch">
+                    <div class="bg-[#F0F7F4] p-6 rounded-lg">
+                        <h3 class="text-2xl font-bold text-[#1A535C] mb-2 flex items-center">
+                            <span class="text-3xl mr-3">👤</span> The Individualist Argument
+                        </h3>
+                        <p class="text-lg font-semibold text-[#FF6B6B]">Applied to Taxes & Regulation</p>
+                        <p class="mt-2 text-[#1A535C]">Individuals possess pre-existing "Natural Rights" to their life and property. The social contract is seen as an illegitimate, un-signed agreement. Therefore, taking property via taxes for collective projects is viewed as a form of coercion or theft.</p>
+                    </div>
+                     <div class="bg-[#F0F7F4] p-6 rounded-lg">
+                        <h3 class="text-2xl font-bold text-[#1A535C] mb-2 flex items-center">
+                            <span class="text-3xl mr-3">🛡️</span> The Collectivist Argument
+                        </h3>
+                        <p class="text-lg font-semibold text-[#4ECDC4]">Applied to Borders & Immigration</p>
+                        <p class="mt-2 text-[#1A535C]">The nation's territory is viewed as the collective property of the "in-group" (its citizens). The government's legitimate role is to protect this property by enforcing rules for entry, making deportation of a "trespasser" a valid act of defense.</p>
+                    </div>
+                </div>
+                <div class="text-center mt-8 p-4 bg-yellow-100 text-yellow-800 rounded-lg border border-yellow-300">
+                    <h4 class="font-bold">The Central Paradox</h4>
+                    <p>The same person may argue for radical individualism to reject a tax, but for tribal collectivism to support a border wall. The reconciling principle is the belief that government's sole purpose is to protect the property of the established in-group.</p>
+                </div>
+            </section>
+
+            <section id="gemini-chatbot" class="bg-white rounded-2xl shadow-lg p-6 md:p-8">
+                <h2 class="text-3xl font-bold text-[#1A535C] mb-4 text-center">Explore the Viewpoint with AI</h2>
+                <p class="text-center text-[#1A535C] max-w-2xl mx-auto mb-4">Have a question? Ask our AI analyst, trained on the principles of free-market environmentalism, for a deeper explanation.</p>
+                <div class="max-w-xl mx-auto">
+                    <div class="flex flex-col sm:flex-row gap-2">
+                        <input type="text" id="chatInput" class="flex-grow p-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-[#4ECDC4] focus:border-transparent transition" placeholder="e.g., Why is private property so important?">
+                        <button id="askChatbotBtn" class="bg-[#4ECDC4] text-white font-bold py-3 px-6 rounded-lg hover:bg-opacity-90 transition-transform transform hover:scale-105">Ask</button>
+                    </div>
+                    <div id="chatResult" class="gemini-response-card mt-4 bg-[#F0F7F4] p-4 rounded-lg text-[#1A535C]"></div>
+                </div>
+            </section>
+
+        </main>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const FONT_COLOR = '#1A535C';
+            const GRID_COLOR = 'rgba(26, 83, 92, 0.1)';
+            const PRIMARY_COLOR = '#FF6B6B';
+            const SECONDARY_COLOR = '#4ECDC4';
+
+            const tooltipTitleCallback = (tooltipItems) => {
+                const item = tooltipItems[0];
+                let label = item.chart.data.labels[item.dataIndex];
+                if (Array.isArray(label)) {
+                    return label.join(' ');
+                } else {
+                    return label;
+                }
+            };
+            
+            const wrapLabels = (label) => {
+                const max = 16;
+                if (label.length <= max) return label;
+                const words = label.split(' ');
+                let lines = [];
+                let currentLine = '';
+                for(const word of words) {
+                    if ((currentLine + ' ' + word).length > max) {
+                        lines.push(currentLine.trim());
+                        currentLine = '';
+                    }
+                    currentLine += word + ' ';
+                }
+                lines.push(currentLine.trim());
+                return lines;
+            };
+
+            const chartOptions = {
+                responsive: true,
+                maintainAspectRatio: false,
+                plugins: {
+                    legend: {
+                        labels: {
+                            color: FONT_COLOR,
+                            font: {
+                                family: "'Inter', sans-serif"
+                            }
+                        }
+                    },
+                    tooltip: {
+                        callbacks: {
+                            title: tooltipTitleCallback
+                        }
+                    }
+                },
+                scales: {
+                    y: {
+                        ticks: { color: FONT_COLOR },
+                        grid: { color: GRID_COLOR }
+                    },
+                    x: {
+                        ticks: { color: FONT_COLOR },
+                        grid: { color: GRID_COLOR }
+                    }
+                }
+            };
+
+            const prosperityCtx = document.getElementById('prosperityChart').getContext('2d');
+            new Chart(prosperityCtx, {
+                type: 'line',
+                data: {
+                    labels: ['Low', 'Lower-Mid', 'Upper-Mid', 'High', 'Very High'],
+                    datasets: [{
+                        label: 'Environmental Protection Index',
+                        data: [20, 35, 55, 75, 90],
+                        borderColor: SECONDARY_COLOR,
+                        backgroundColor: 'rgba(78, 205, 196, 0.2)',
+                        fill: true,
+                        tension: 0.4
+                    }]
+                },
+                options: { ...chartOptions, scales: { ...chartOptions.scales, x: {...chartOptions.scales.x, title: { display: true, text: 'GDP Per Capita Category', color: FONT_COLOR }}, y: {...chartOptions.scales.y, min: 0, max: 100} } }
+            });
+
+            const riskCtx = document.getElementById('riskChart').getContext('2d');
+            new Chart(riskCtx, {
+                type: 'bar',
+                data: {
+                    labels: ['Immediate Economic Costs', 'Distant Environmental Risks'].map(wrapLabels),
+                    datasets: [{
+                        label: 'Perceived Weight/Urgency',
+                        data: [90, 45],
+                        backgroundColor: [PRIMARY_COLOR, SECONDARY_COLOR],
+                        borderColor: ['#FF6B6B', '#4ECDC4'],
+                        borderWidth: 1
+                    }]
+                },
+                options: { ...chartOptions, indexAxis: 'y', plugins: { legend: { display: false } }, scales: { x: { min: 0, max: 100 } } }
+            });
+
+            const moralCtx = document.getElementById('moralChart').getContext('2d');
+            new Chart(moralCtx, {
+                type: 'radar',
+                data: {
+                    labels: ['Care/Harm', 'Fairness', 'Loyalty', 'Authority', 'Purity/Sanctity'],
+                    datasets: [{
+                        label: 'Liberals',
+                        data: [9, 8, 3, 2, 2],
+                        fill: true,
+                        backgroundColor: 'rgba(255, 107, 107, 0.2)',
+                        borderColor: PRIMARY_COLOR,
+                        pointBackgroundColor: PRIMARY_COLOR,
+                    }, {
+                        label: 'Conservatives',
+                        data: [6, 6, 7, 7, 7],
+                        fill: true,
+                        backgroundColor: 'rgba(78, 205, 196, 0.2)',
+                        borderColor: SECONDARY_COLOR,
+                        pointBackgroundColor: SECONDARY_COLOR,
+                    }]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    plugins: {
+                         legend: {
+                            labels: {
+                                color: FONT_COLOR,
+                                font: {
+                                    family: "'Inter', sans-serif"
+                                }
+                            }
+                        },
+                        tooltip: {
+                            callbacks: {
+                                title: tooltipTitleCallback
+                            }
+                        }
+                    },
+                    scales: {
+                        r: {
+                            angleLines: { color: GRID_COLOR },
+                            grid: { color: GRID_COLOR },
+                            pointLabels: {
+                                color: FONT_COLOR,
+                                font: { size: 12, family: "'Inter', sans-serif"}
+                            },
+                            ticks: {
+                                backdropColor: 'rgba(240, 247, 244, 0.75)',
+                                color: FONT_COLOR,
+                            },
+                            min: 0,
+                            max: 10
+                        }
+                    }
+                }
+            });
+
+            const apiKey = process.env.GEMINI_API_KEY;
+            const apiUrl = `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-preview-09-2025:generateContent?key=${apiKey}`;
+
+            async function callGeminiAPI(systemPrompt, userQuery, resultElement, buttonElement) {
+                resultElement.classList.remove('visible');
+                resultElement.innerHTML = 'Generating...';
+                buttonElement.disabled = true;
+
+                const payload = {
+                    contents: [{ parts: [{ text: userQuery }] }],
+                    systemInstruction: {
+                        parts: [{ text: systemPrompt }]
+                    },
+                };
+
+                try {
+                    const response = await fetch(apiUrl, {
+                        method: 'POST',
+                        headers: { 'Content-Type': 'application/json' },
+                        body: JSON.stringify(payload)
+                    });
+
+                    if (!response.ok) {
+                        throw new Error(`API call failed with status: ${response.status}`);
+                    }
+                    
+                    const result = await response.json();
+                    const candidate = result.candidates?.[0];
+
+                    if (candidate && candidate.content?.parts?.[0]?.text) {
+                        resultElement.innerHTML = candidate.content.parts[0].text.replace(/\n/g, '<br>');
+                    } else {
+                        resultElement.innerHTML = 'Sorry, I could not generate a response. Please try again.';
+                    }
+                } catch (error) {
+                    console.error('Gemini API Error:', error);
+                    resultElement.innerHTML = 'An error occurred. Please check the console for details.';
+                } finally {
+                    resultElement.classList.add('visible');
+                    buttonElement.disabled = false;
+                }
+            }
+
+            const generateSolutionBtn = document.getElementById('generateSolutionBtn');
+            const problemInput = document.getElementById('problemInput');
+            const solutionResult = document.getElementById('solutionResult');
+            
+            generateSolutionBtn.addEventListener('click', () => {
+                const userQuery = problemInput.value;
+                if (!userQuery.trim()) {
+                    solutionResult.innerHTML = 'Please describe a problem first.';
+                    solutionResult.classList.add('visible');
+                    return;
+                }
+                const systemPrompt = "Act as a free-market environmentalist and propose a creative, non-regulatory, market-based solution to the following environmental problem. The solution should involve property rights, incentives, or voluntary action. Be concise and explain the logic.";
+                callGeminiAPI(systemPrompt, userQuery, solutionResult, generateSolutionBtn);
+            });
+            
+            const askChatbotBtn = document.getElementById('askChatbotBtn');
+            const chatInput = document.getElementById('chatInput');
+            const chatResult = document.getElementById('chatResult');
+
+            askChatbotBtn.addEventListener('click', () => {
+                const userQuery = chatInput.value;
+                 if (!userQuery.trim()) {
+                    chatResult.innerHTML = 'Please ask a question first.';
+                    chatResult.classList.add('visible');
+                    return;
+                }
+                const systemPrompt = "Act as a thoughtful conservative political analyst explaining the free-market environmental perspective, based on the principles outlined in this infographic. Explain concepts clearly and concisely, without jargon. Your tone should be explanatory and neutral.";
+                callGeminiAPI(systemPrompt, userQuery, chatResult, askChatbotBtn);
+            });
+        });
+    </script>
+</body>
+</html>
+
